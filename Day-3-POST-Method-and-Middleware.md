@@ -92,7 +92,8 @@ res.status(201).json(data);
 
 ```bash
 cd Day3
-npm install
+npm init -y
+npm i express
 node server.js
 ```
 
