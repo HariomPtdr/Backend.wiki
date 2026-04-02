@@ -74,7 +74,8 @@ res.json({ key: 'value' });  // Sends JSON data
 
 ```bash
 cd Day2
-npm install
+npm init -y
+npm i express
 npx nodemon server.js
 ```
 
