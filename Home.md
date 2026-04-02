@@ -69,7 +69,8 @@ Each day's folder can be run independently:
 
 ```bash
 cd DayX
-npm install
+npm init -y
+npm i express
 npm run dev        # Days 4-7 (uses nodemon)
 # OR
 node server.js     # Days 1-3
