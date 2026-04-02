@@ -116,7 +116,8 @@ Deep dive into HTTP status codes and setting up MongoDB Atlas cloud database wit
 
 ```bash
 cd Day5
-npm install
+npm init -y
+npm i express
 npm run dev
 ```
 
