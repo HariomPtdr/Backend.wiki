@@ -167,4 +167,4 @@ Day4/
 
 ## Next Steps
 
-Proceed to [[Day 5 - Status Codes & MongoDB Setup]] to learn about HTTP status codes in detail and set up MongoDB.
+Proceed to [Day 5 - Status Codes & MongoDB Setup](Day-5-Status-Codes-and-MongoDB-Setup) to learn about HTTP status codes in detail and set up MongoDB.

@@ -92,4 +92,4 @@ npx nodemon server.js
 
 ## Next Steps
 
-Proceed to [[Day 3 - POST Method & Middleware]] to learn about creating resources and parsing request bodies.
+Proceed to [Day 3 - POST Method & Middleware](Day-3-POST-Method-and-Middleware) to learn about creating resources and parsing request bodies.

@@ -58,4 +58,4 @@ Visit `http://localhost:3000` in your browser.
 
 ## Next Steps
 
-Proceed to [[Day 2 - GET Method & Static Files]] to learn about handling GET requests and serving static files.
+Proceed to [Day 2 - GET Method & Static Files](Day-2-GET-Method-and-Static-Files) to learn about handling GET requests and serving static files.

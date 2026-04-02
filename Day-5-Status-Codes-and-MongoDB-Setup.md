@@ -125,4 +125,4 @@ npm run dev
 
 ## Next Steps
 
-Proceed to [[Day 6 - MongoDB Connection & Environment Variables]] to connect your Express app to MongoDB.
+Proceed to [Day 6 - MongoDB Connection & Environment Variables](Day-6-MongoDB-Connection-and-Environment-Variables) to connect your Express app to MongoDB.

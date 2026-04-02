@@ -151,4 +151,4 @@ Server running on port 3000
 
 ## Next Steps
 
-Proceed to [[Day 7 - MongoDB Models & Database Operations]] to create Mongoose models and perform CRUD operations on the database.
+Proceed to [Day 7 - MongoDB Models & Database Operations](Day-7-MongoDB-Models-and-Database-Operations) to create Mongoose models and perform CRUD operations on the database.

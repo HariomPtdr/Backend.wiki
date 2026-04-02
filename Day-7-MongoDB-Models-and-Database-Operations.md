@@ -286,4 +286,4 @@ You can now:
 - Create relationships between collections
 - Deploy to a cloud platform
 
-Back to [[Home]]
+Back to [Home](Home)

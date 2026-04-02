@@ -126,4 +126,4 @@ node server.js
 
 ## Next Steps
 
-Proceed to [[Day 4 - DELETE, PATCH & Scripts]] to learn about updating, deleting resources, and npm scripts.
+Proceed to [Day 4 - DELETE, PATCH & Scripts](Day-4-DELETE-PATCH-and-Scripts) to learn about updating, deleting resources, and npm scripts.

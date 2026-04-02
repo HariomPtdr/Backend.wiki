@@ -6,13 +6,13 @@ Welcome to the **Backend Learning Journey** wiki! This is a comprehensive resour
 
 ## Quick Navigation
 
-- [[Day 1 - Basic Server Setup]]
-- [[Day 2 - GET Method & Static Files]]
-- [[Day 3 - POST Method & Middleware]]
-- [[Day 4 - DELETE, PATCH & Scripts]]
-- [[Day 5 - Status Codes & MongoDB Setup]]
-- [[Day 6 - MongoDB Connection & Environment Variables]]
-- [[Day 7 - MongoDB Models & Database Operations]]
+- [Day 1 - Basic Server Setup](Day-1-Basic-Server-Setup)
+- [Day 2 - GET Method & Static Files](Day-2-GET-Method-and-Static-Files)
+- [Day 3 - POST Method & Middleware](Day-3-POST-Method-and-Middleware)
+- [Day 4 - DELETE, PATCH & Scripts](Day-4-DELETE-PATCH-and-Scripts)
+- [Day 5 - Status Codes & MongoDB Setup](Day-5-Status-Codes-and-MongoDB-Setup)
+- [Day 6 - MongoDB Connection & Environment Variables](Day-6-MongoDB-Connection-and-Environment-Variables)
+- [Day 7 - MongoDB Models & Database Operations](Day-7-MongoDB-Models-and-Database-Operations)
 
 ---
 
