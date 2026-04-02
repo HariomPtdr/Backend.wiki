@@ -226,7 +226,9 @@ app.post('/notes', async (req, res) => {
 
 ```bash
 cd Day7
-npm install
+npm init -y
+npm i express
+npm i mongoose
 npm run dev
 ```
 
