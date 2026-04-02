@@ -135,7 +135,8 @@ module.exports = app;
 
 ```bash
 cd Day4
-npm install
+npm init -y
+npm i express
 npm run dev
 ```
 
