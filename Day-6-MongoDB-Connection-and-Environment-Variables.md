@@ -132,7 +132,9 @@ node_modules/
 
 ```bash
 cd Day6
-npm install
+npm init -y
+npm i express
+npm i mongoose
 npm run dev
 ```
 
