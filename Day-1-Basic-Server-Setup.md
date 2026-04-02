@@ -47,7 +47,8 @@ Project configuration with Express dependency.
 
 ```bash
 cd Day1
-npm install
+npm init -y
+npm i express
 node app.js
 ```
 
